@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeet Vadhadiya | Technical Support Specialist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap');
+        
+        :root {
+            --primary: #0f172a;
+        }
+        
+        .name-font {
+            font-family: 'Calibri', 'Segoe UI', system-ui, sans-serif;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+        
+        .hero-bg {
+            background: linear-gradient(135deg, #0f172a 0%, #1e2937 100%);
+        }
+        
+        .section-header {
+            position: relative;
+        }
+        
+        .section-header:after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 3px;
+            background: #3b82f6;
+            bottom: -8px;
+            left: 0;
+        }
+        
+        .nav-link {
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .nav-link:hover {
+            color: #3b82f6;
+            transform: translateY(-1px);
+        }
+        
+        .card {
+            transition: transform 0.3s cubic-bezier(0.4, 0.0, 0.2, 1), 
+                        box-shadow 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+        }
+        
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+        
+        .timeline-dot {
+            width: 16px;
+            height: 16px;
+            background: #3b82f6;
+            border: 3px solid #e2e8f0;
+        }
+        
+        .cert-badge {
+            transition: transform 0.3s ease;
+        }
+        
+        .cert-badge:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+    <!-- Navbar -->
+    <nav class="bg-white border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-9 h-9 bg-blue-600 rounded-xl flex items-center justify-center text-white font-bold text-xl">JV</div>
+                <span class="name-font text-2xl tracking-tight text-slate-900">Jeet Vadhadiya</span>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+                <a href="#about" class="nav-link text-slate-600 hover:text-slate-900">About</a>
+                <a href="#experience" class="nav-link text-slate-600 hover:text-slate-900">Experience</a>
+                <a href="#skills" class="nav-link text-slate-600 hover:text-slate-900">Skills</a>
+                <a href="#certifications" class="nav-link text-slate-600 hover:text-slate-900">Certifications</a>
+                <a href="#education" class="nav-link text-slate-600 hover:text-slate-900">Education</a>
+                <a href="#contact" class="nav-link text-slate-600 hover:text-slate-900">Contact</a>
+            </div>
+            
+            <div class="flex items-center gap-4">
+                <a href="https://linkedin.com/in/jeetvadhadiya" target="_blank" 
+                   class="px-5 py-2.5 text-sm font-semibold border border-slate-300 hover:border-slate-400 rounded-2xl flex items-center gap-2">
+                    <i class="fab fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </a>
+                <button onclick="window.location.href='#contact'" 
+                        class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2.5 rounded-2xl text-sm font-semibold transition-colors">
+                    Get In Touch
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero-bg text-white py-24">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-8">
+                <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-5 py-2 rounded-3xl text-sm">
+                    <div class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></div>
+                    Available for Opportunities
+                </div>
+                
+                <h1 class="name-font text-7xl md:text-8xl leading-none tracking-tighter text-white">
+                    JEET<br>VADHADIYA
+                </h1>
+                
+                <p class="text-2xl text-slate-300 max-w-md">
+                    Technical Support Specialist &amp; Cloud Enthusiast
+                </p>
+                
+                <p class="text-slate-400 max-w-lg text-lg">
+                    3+ years delivering exceptional Tier 1 &amp; 2 support in SaaS and Telecom. 
+                    Passionate about Azure, troubleshooting, and customer success.
+                </p>
+                
+                <div class="flex flex-wrap gap-4">
+                    <a href="#contact" 
+                       class="bg-white text-slate-900 px-8 py-4 rounded-3xl font-semibold flex items-center gap-3 hover:shadow-2xl transition-all group">
+                        Let's Connect
+                        <i class="fas fa-arrow-right group-active:rotate-45 transition"></i>
+                    </a>
+                    
+                    <a href="#" onclick="downloadResume()" 
+                       class="border border-white/70 hover:border-white px-8 py-4 rounded-3xl font-medium flex items-center gap-3 transition-all">
+                        <i class="fas fa-download"></i>
+                        Download Resume
+                    </a>
+                </div>
+                
+                <div class="flex items-center gap-8 text-sm pt-6">
+                    <div>
+                        <div class="text-emerald-400 text-xs tracking-widest">CURRENTLY IN</div>
+                        <div class="font-semibold">Toronto, Canada</div>
+                    </div>
+                    <div class="h-8 w-px bg-white/20"></div>
+                    <div>
+                        <div class="text-emerald-400 text-xs tracking-widest">OPEN TO</div>
+                        <div class="font-semibold">Remote • Hybrid • On-site</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flex justify-center">
+                <div class="relative">
+                    <div class="w-80 h-80 md:w-96 md:h-96 bg-gradient-to-br from-blue-400 to-indigo-600 rounded-3xl overflow-hidden border-8 border-white/20 shadow-2xl">
+                        <!-- Placeholder for profile photo -->
+                        <div class="w-full h-full bg-slate-800 flex items-center justify-center text-white text-6xl font-light name-font">
+                            JV
+                        </div>
+                    </div>
+                    <div class="absolute -bottom-4 -right-4 bg-white text-slate-900 px-6 py-3 rounded-2xl shadow-xl flex items-center gap-3">
+                        <div class="text-emerald-500">
+                            <i class="fas fa-check-circle text-2xl"></i>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-sm">95%+ CSAT</div>
+                            <div class="text-xs text-slate-500">Average across roles</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-16 text-slate-400 text-sm flex items-center justify-center gap-8">
+            <div class="flex items-center gap-2">
+                <i class="fas fa-arrow-down"></i>
+                <span>Scroll to explore</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- About -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-16 items-center">
+                <div class="md:col-span-7">
+                    <h2 class="section-header text-5xl font-semibold name-font tracking-tight mb-8">Professional Summary</h2>
+                    <div class="prose prose-lg text-slate-600 max-w-none">
+                        <p class="text-lg leading-relaxed">
+                            Client-focused Technical Support Specialist with 3+ years of experience in fast-paced SaaS and telecom environments. 
+                            Skilled at root cause analysis, troubleshooting complex product issues, and delivering clear client-facing communications 
+                            across phone, email, and chat.
+                        </p>
+                        <p class="text-lg leading-relaxed">
+                            Proficient with Zendesk, Jira, ServiceNow, and Confluence. Strong track record in documentation, escalation management, 
+                            and driving first-contact resolution. Passionate about cloud technologies (Azure) and continuously expanding my skill set 
+                            through certifications and hands-on learning.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="md:col-span-5 bg-slate-50 border border-slate-100 rounded-3xl p-8">
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-headset text-2xl"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold">Tier 1 &amp; 2 Support Expert</div>
+                                <div class="text-sm text-slate-500">Rogers • VI Telecom</div>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 bg-emerald-100 text-emerald-600 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-cloud text-2xl"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold">Cloud &amp; Identity Management</div>
+                                <div class="text-sm text-slate-500">Azure AD • Intune • Active Directory</div>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 bg-amber-100 text-amber-600 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-chart-line text-2xl"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold">95%+ Customer Satisfaction</div>
+                                <div class="text-sm text-slate-500">Consistently across all roles</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <span class="px-4 py-1.5 bg-blue-100 text-blue-700 text-xs font-semibold rounded-full">JOURNEY</span>
+                    <h2 class="section-header text-5xl font-semibold name-font tracking-tight mt-3">Professional Experience</h2>
+                </div>
+                <a href="#" onclick="downloadResume()" class="text-blue-600 hover:text-blue-700 flex items-center gap-2 text-sm font-medium">
+                    <span>Download Full Resume</span>
+                    <i class="fas fa-arrow-down text-xs"></i>
+                </a>
+            </div>
+            
+            <div class="space-y-12">
+                <!-- Rogers -->
+                <div class="card bg-white rounded-3xl p-8 border border-slate-100 grid md:grid-cols-12 gap-8">
+                    <div class="md:col-span-4">
+                        <div class="text-blue-600 font-mono text-sm mb-1">AUG 2025 — MAY 2026</div>
+                        <div class="text-2xl font-semibold name-font">Rogers</div>
+                        <div class="text-xl text-slate-500">Technical Support Specialist</div>
+                        <div class="mt-6 inline-flex items-center gap-2 text-xs bg-slate-100 px-4 py-2 rounded-2xl">
+                            <span class="text-emerald-500">●</span>
+                            TORONTO, CANADA
+                        </div>
+                    </div>
+                    <div class="md:col-span-8">
+                        <ul class="space-y-4 text-slate-600">
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 mt-1.5">→</span>
+                                Delivered Tier 1 and Tier 2 technical support for <strong>400+ monthly incidents</strong> across internet, cable, satellite, and home phone services.
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 mt-1.5">→</span>
+                                Maintained <strong>95%+ CSAT score</strong> while managing tickets in ServiceNow and meeting strict SLA targets (AHT, FCR).
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 mt-1.5">→</span>
+                                Created knowledge base articles and collaborated with cross-functional teams to reduce repeat tickets.
+                            </li>
+                        </ul>
+                        <div class="mt-8 flex flex-wrap gap-2">
+                            <span class="text-xs px-4 py-2 bg-slate-100 rounded-3xl">ServiceNow</span>
+                            <span class="text-xs px-4 py-2 bg-slate-100 rounded-3xl">Network Troubleshooting</span>
+                            <span class="text-xs px-4 py-2 bg-slate-100 rounded-3xl">Hardware Support</span>
+                            <span class="text-xs px-4 py-2 bg-slate-100 rounded-3xl">Documentation</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- QSR -->
+                <div class="card bg-white rounded-3xl p-8 border border-slate-100 grid md:grid-cols-12 gap-8">
+                    <div class="md:col-span-4">
+                        <div class="text-blue-600 font-mono text-sm mb-1">FEB 2023 — JAN 2026</div>
+                        <div class="text-2xl font-semibold name-font">QSR</div>
+                        <div class="text-xl text-slate-500">Customer Service Representative</div>
+                        <div class="mt-6 inline-flex items-center gap-2 text-xs bg-slate-100 px-4 py-2 rounded-2xl">
+                            <span class="text-emerald-500">●</span>
+                            TORONTO, CANADA
+                        </div>
+                    </div>
+                    <div class="md:col-span-8">
+                        <ul class="space-y-4 text-slate-600">
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 mt-1.5">→</span>
+                                Consistently achieved <strong>95% customer satisfaction rate</strong> through efficient issue resolution.
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 mt-1.5">→</span>
+                                Managed high-volume transactions with 100% accuracy and received Employee of the Month recognition.
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 mt-1.5">→</span>
+                                Demonstrated exceptional problem-solving and teamwork in a fast-paced retail environment.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- VI Telecom -->
+                <div class="card bg-white rounded-3xl p-8 border border-slate-100 grid md:grid-cols-12 gap-8">
+                    <div class="md:col-span-4">
+                        <div class="text-blue-600 font-mono text-sm mb-1">MAY 2021 — APR 2022</div>
+                        <div class="text-2xl font-semibold name-font">VI Telecom</div>
+                        <div class="text-xl text-slate-500">Technical Support Advisor</div>
+                        <div class="mt-6 inline-flex items-center gap-2 text-xs bg-slate-100 px-4 py-2 rounded-2xl">
+                            <span class="text-emerald-500">●</span>
+                            INDIA
+                        </div>
+                    </div>
+                    <div class="md:col-span-8">
+                        <ul class="space-y-4 text-slate-600">
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 mt-1.5">→</span>
+                                Achieved <strong>90% prompt resolution rate</strong> and 85% complex issue resolution rate.
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 mt-1.5">→</span>
+                                Utilized decision-support tools and monitored ticket queues to maintain high service quality.
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-blue-500 mt-1.5">→</span>
+                                Delivered clear technical communication via calls and digital channels.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="section-header text-5xl font-semibold name-font tracking-tight mb-4">Technical Toolkit</h2>
+            <p class="text-slate-500 mb-12 max-w-md">Tools and technologies I use daily to deliver exceptional technical support and cloud solutions.</p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Column 1 -->
+                <div class="space-y-8">
+                    <div>
+                        <div class="uppercase text-xs tracking-widest text-slate-400 mb-4">Help Desk &amp; ITSM</div>
+                        <div class="flex flex-wrap gap-3">
+                            <div class="skill-tag">ServiceNow</div>
+                            <div class="skill-tag">Jira</div>
+                            <div class="skill-tag">Zendesk</div>
+                            <div class="skill-tag">Salesforce</div>
+                            <div class="skill-tag">Incident Management</div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="uppercase text-xs tracking-widest text-slate-400 mb-4">OS &amp; Endpoints</div>
+                        <div class="flex flex-wrap gap-3">
+                            <div class="skill-tag">Windows 10/11</div>
+                            <div class="skill-tag">macOS</div>
+                            <div class="skill-tag">Linux</div>
+                            <div class="skill-tag">Microsoft 365</div>
+                            <div class="skill-tag">Active Directory</div>
+                            <div class="skill-tag">Intune</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Column 2 -->
+                <div class="space-y-8">
+                    <div>
+                        <div class="uppercase text-xs tracking-widest text-slate-400 mb-4">Networking &amp; Security</div>
+                        <div class="flex flex-wrap gap-3">
+                            <div class="skill-tag">TCP/IP</div>
+                            <div class="skill-tag">DNS &amp; DHCP</div>
+                            <div class="skill-tag">VPNs</div>
+                            <div class="skill-tag">Firewalls</div>
+                            <div class="skill-tag">VLANs</div>
+                            <div class="skill-tag">LAN/WAN</div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="uppercase text-xs tracking-widest text-slate-400 mb-4">Cloud &amp; Identity</div>
+                        <div class="flex flex-wrap gap-3">
+                            <div class="skill-tag">Azure</div>
+                            <div class="skill-tag">Azure AD</div>
+                            <div class="skill-tag">AWS (Fundamentals)</div>
+                            <div class="skill-tag">GPO Management</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Column 3 -->
+                <div class="space-y-8">
+                    <div>
+                        <div class="uppercase text-xs tracking-widest text-slate-400 mb-4">Scripting &amp; Others</div>
+                        <div class="flex flex-wrap gap-3">
+                            <div class="skill-tag">Python</div>
+                            <div class="skill-tag">PowerShell</div>
+                            <div class="skill-tag">Bash</div>
+                            <div class="skill-tag">MSSQL</div>
+                        </div>
+                    </div>
+                    <div class="pt-8 border-t">
+                        <div class="uppercase text-xs tracking-widest text-slate-400 mb-6">Soft Skills</div>
+                        <div class="grid grid-cols-2 gap-4 text-sm">
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-check text-emerald-500"></i>
+                                <span>First-Contact Resolution</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-check text-emerald-500"></i>
+                                <span>Customer Communication</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-check text-emerald-500"></i>
+                                <span>Escalation Management</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-check text-emerald-500"></i>
+                                <span>Technical Curiosity</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="section-header text-5xl font-semibold name-font tracking-tight mb-4">Certifications</h2>
+            <p class="text-slate-500 mb-12">Validated expertise through industry-recognized credentials.</p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Google Cert -->
+                <div class="card bg-white rounded-3xl overflow-hidden border border-slate-100">
+                    <div class="h-2 bg-gradient-to-r from-green-400 to-blue-500"></div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <div class="font-semibold text-xl">Technical Support Fundamentals</div>
+                                <div class="text-emerald-600 text-sm mt-1">Google • Coursera</div>
+                                <div class="text-xs text-slate-400 mt-6">November 2022</div>
+                            </div>
+                            <img src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/http://coursera-university-assets.s3.amazonaws.com/92/d0d1ee4a844037be9a2d349ee5f59d/GoogleG_FullColor_RGB.png?auto=format,compress&dpr=1&w=80&h=80" 
+                                 alt="Google" class="w-16 h-16 cert-badge">
+                        </div>
+                        
+                        <a href="https://www.coursera.org/account/accomplishments/verify/9AWGFFPPZRXB" target="_blank"
+                           class="mt-8 inline-flex items-center gap-2 text-blue-600 hover:text-blue-700 text-sm font-medium">
+                            <span>Verify Certificate</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- AZ-900 -->
+                <div class="card bg-white rounded-3xl overflow-hidden border border-slate-100">
+                    <div class="h-2 bg-gradient-to-r from-blue-500 to-cyan-500"></div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <div class="font-semibold text-xl">Microsoft Certified: Azure Fundamentals</div>
+                                <div class="text-blue-600 text-sm mt-1">AZ-900</div>
+                                <div class="text-xs text-slate-400 mt-6">March 2023</div>
+                            </div>
+                            <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center text-4xl cert-badge">
+                                <span class="text-blue-600">☁️</span>
+                            </div>
+                        </div>
+                        
+                        <a href="https://www.credly.com/badges/8f7ef154-ba17-4138-87e7-6ddaa0562a76" target="_blank"
+                           class="mt-8 inline-flex items-center gap-2 text-blue-600 hover:text-blue-700 text-sm font-medium">
+                            <span>View on Credly</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- SC-900 -->
+                <div class="card bg-white rounded-3xl overflow-hidden border border-slate-100">
+                    <div class="h-2 bg-gradient-to-r from-purple-500 to-violet-600"></div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <div class="font-semibold text-xl">Microsoft Certified: Security, Compliance, and Identity Fundamentals</div>
+                                <div class="text-purple-600 text-sm mt-1">SC-900</div>
+                                <div class="text-xs text-slate-400 mt-6">Issued</div>
+                            </div>
+                            <div class="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center text-4xl cert-badge">
+                                🔐
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- CompTIA A+ -->
+                <div class="card bg-white rounded-3xl overflow-hidden border border-slate-100">
+                    <div class="h-2 bg-gradient-to-r from-red-500 to-orange-500"></div>
+                    <div class="p-8">
+                        <div>
+                            <div class="font-semibold text-xl">CompTIA A+</div>
+                            <div class="text-red-600 text-sm mt-1">Core Series</div>
+                            <div class="mt-12 text-xs text-slate-500">Industry standard for IT technical support</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="section-header text-5xl font-semibold name-font tracking-tight mb-12">Education</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-slate-50 border border-slate-100 p-10 rounded-3xl">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="text-4xl">🎓</div>
+                        <div>
+                            <div class="font-semibold text-2xl">George Brown College</div>
+                            <div class="text-slate-500">Toronto, Canada</div>
+                        </div>
+                    </div>
+                    <div class="text-2xl font-medium">Post Graduate Certificate in Cloud Computing Technologies</div>
+                    <div class="text-emerald-600 mt-8 text-sm font-medium">EXPECTED / IN PROGRESS</div>
+                </div>
+                
+                <div class="bg-slate-50 border border-slate-100 p-10 rounded-3xl">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="text-4xl">🛡️</div>
+                        <div>
+                            <div class="font-semibold text-2xl">Mohawk College</div>
+                            <div class="text-slate-500">Hamilton, Canada</div>
+                        </div>
+                    </div>
+                    <div class="text-2xl font-medium">Post Graduate Certificate in Cybersecurity Analytics</div>
+                </div>
+                
+                <div class="md:col-span-2 bg-slate-900 text-white p-10 rounded-3xl mt-4">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <div class="text-blue-400 text-sm font-medium mb-2">INDIA</div>
+                            <div class="text-3xl font-semibold name-font">Atmiya University</div>
+                            <div class="text-2xl text-slate-300">Bachelor of Technology in Information Technology</div>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-xs opacity-60">COMPLETED</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-16">
+                <div class="md:col-span-5">
+                    <h2 class="text-5xl name-font tracking-tight leading-none mb-8">Let's build something<br>great together.</h2>
+                    <p class="text-slate-400 text-lg max-w-xs">
+                        Whether you're looking for technical support talent, cloud expertise, or just want to connect — I'm always happy to chat.
+                    </p>
+                    
+                    <div class="mt-16 space-y-8">
+                        <div>
+                            <div class="text-xs uppercase tracking-widest text-slate-500 mb-2">EMAIL</div>
+                            <a href="/cdn-cgi/l/email-protection#b8d2ddddccced9dcd0d9dcd1c1d9f8dfd5d9d1d496dbd7d5" class="text-xl hover:text-blue-400 transition"><span class="__cf_email__" data-cfemail="42282727363423262a23262b3b2302252f232b2e6c212d2f">[email&#160;protected]</span></a>
+                        </div>
+                        <div>
+                            <div class="text-xs uppercase tracking-widest text-slate-500 mb-2">PHONE</div>
+                            <a href="tel:+16478971916" class="text-xl hover:text-blue-400 transition">+1 (647) 897-1916</a>
+                        </div>
+                        <div>
+                            <div class="text-xs uppercase tracking-widest text-slate-500 mb-3">CONNECT</div>
+                            <div class="flex gap-6 text-3xl">
+                                <a href="https://linkedin.com/in/jeetvadhadiya" target="_blank" class="hover:text-blue-400"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="hover:text-blue-400"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:col-span-7 bg-white/5 backdrop-blur-xl border border-white/10 rounded-3xl p-10">
+                    <form class="space-y-8" onsubmit="handleSubmit(event)">
+                        <div class="grid grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-xs tracking-widest mb-2 text-slate-400">FIRST NAME</label>
+                                <input type="text" id="fname" class="w-full bg-transparent border-b border-white/30 focus:border-white py-3 outline-none text-lg" placeholder="Jeet">
+                            </div>
+                            <div>
+                                <label class="block text-xs tracking-widest mb-2 text-slate-400">LAST NAME</label>
+                                <input type="text" id="lname" class="w-full bg-transparent border-b border-white/30 focus:border-white py-3 outline-none text-lg" placeholder="Vadhadiya">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-xs tracking-widest mb-2 text-slate-400">EMAIL ADDRESS</label>
+                            <input type="email" id="email" class="w-full bg-transparent border-b border-white/30 focus:border-white py-3 outline-none text-lg" placeholder="you@email.com">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-xs tracking-widest mb-2 text-slate-400">MESSAGE</label>
+                            <textarea id="message" rows="5" class="w-full bg-transparent border-b border-white/30 focus:border-white py-3 outline-none text-lg resize-none" placeholder="Hi Jeet, I came across your profile..."></textarea>
+                        </div>
+                        
+                        <button type="submit" 
+                                class="w-full bg-white text-slate-900 py-6 rounded-3xl font-semibold text-lg hover:bg-amber-300 transition-all active:scale-[0.985]">
+                            SEND MESSAGE
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-12">
+        <div class="max-w-7xl mx-auto px-6 text-center text-sm">
+            <p>&copy; 2026 Jeet Vadhadiya. Built with intention.</p>
+            <p class="mt-2 text-xs">This website was created to showcase professional experience and certifications.</p>
+        </div>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        function downloadResume() {
+            alert("Resume download would be triggered here.\n\nIn a real deployment, this would link to a PDF version of your resume.");
+            // In production: window.open('resume.pdf', '_blank');
+        }
+        
+        function handleSubmit(e) {
+            e.preventDefault();
+            const fname = document.getElementById('fname').value;
+            alert(`Thank you, ${fname || 'Jeet'}! Your message has been received. I'll get back to you shortly.`);
+            e.target.reset();
+        }
+        
+        // Tailwind script already included via CDN
+        console.log('%cJeet Vadhadiya Portfolio Loaded Successfully ✅', 'color:#3b82f6; font-family:monospace');
+        
+        // Simple smooth scrolling for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const targetId = this.getAttribute('href').substring(1);
+                if (targetId && document.getElementById(targetId)) {
+                    e.preventDefault();
+                    document.getElementById(targetId).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
